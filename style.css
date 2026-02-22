@@ -1,0 +1,262 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+}
+.conteiner{
+     
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+
+.header{
+    margin: 25px 20px;
+    
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    font-size: large;
+    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: 500;
+}
+.hero-content{
+    max-width: 500px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        flex-direction: column;
+}
+.hero{
+    background: url(Frame\ \(13\).png) center / cover;
+    height: 420px;
+    display: flex;
+}
+.hero h1{
+    font-size: 36px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+.hero a{
+    margin-top: 10px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.884);
+    
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.zag{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.zag h1{
+    margin-bottom: 30px;
+    font-size: 36px;
+    font-weight: 500;
+}
+.zag a{
+    margin-top: 30px;
+    font-size: small;
+    font-weight: 500;
+    
+}
+.cards{
+    display: flex;
+justify-content: center;
+gap: 30px;
+align-items: center;
+margin-top: 50px;
+}
+.card img{
+width: 100%;
+border-radius: 6px;
+}
+.card{
+text-align: center;
+
+}
+.card h1{
+    margin: 20px 0 20px;
+    font-size: 30px;
+    font-weight: 500;
+}
+.card a{
+    font-size: small;
+    font-weight: 450;
+}
+.dot{
+    height: 6px;
+    width: 6px;
+    background: black;
+    border-radius: 50%;
+
+}
+.dots {
+display: flex;
+justify-content: center;
+gap: 12px;
+margin-top: 30px;
+}
+.products{
+    display: flex;
+
+    gap: 30px;
+    margin-top: 10px;
+
+}
+.product img{
+   width: 100%;
+    border-radius: 6px;
+}
+.product p{
+    margin-top: 10px;
+    color: gray;
+    font-weight: 540;
+}
+
+.hero-2{
+    background: url(Rectangle\ \(4\).png) center / cover;
+    height: 380px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin: 80px 0;
+}
+.hero-content-2 h1{
+    font-weight: 400;
+    font-size: 70px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.hero-content-2 a{
+    margin-top: 10px;
+    color: white;
+    font-size: small;
+}
+.hero-content-2{
+    display: flex;
+    flex-direction: column;
+}
+.zag-2{
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.zag-2 p{
+    margin-top: 25px;
+    color: gray;
+    text-align: center;
+}
+.zag-2 h1{
+    font-size: 36px;
+    font-weight: 500
+}
+.persons{
+    display: grid;
+    grid-template-columns: repeat(6, 4fr);
+    gap: 5px;
+}
+.person{
+    border-radius: 6px;
+}
+.zag-4{
+    display: flex;
+    flex-direction: column;
+    margin-top: 70px;
+    justify-content: center;
+    align-items: center;
+}
+.zag-4 h1{
+    font-size: 36px;
+    font-weight: 500;
+    
+}
+.zag-4 a{
+    margin-top: 40px;
+    font-size: small;
+    font-weight: 500;
+}
+.footer{
+    background: url(Rectangle\ \(6\).png) center / cover;
+    height: 350px;
+    max-width: 1480px;
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foot{
+display: flex;
+flex-direction: column;  
+text-align: center;
+color: white;
+}
+.foot h1{
+    font-size: 36px;
+    font-weight: 500;
+}
+.foot img{
+    margin-bottom: 20px;
+    
+}
+.foot p{
+    margin-top: 30px;
+}
+.photo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 70px 0 70px;
+    
+}
+
+.zag-3{
+    display: flex;
+    flex-direction: column;
+    margin-top: 70px;
+    justify-content: center;
+    align-items: center;
+    max-width: 600px;
+    text-align: center;
+}
+.zag-3 h1{
+    font-size: 36px;
+    font-weight: 500;
+}
+.zag-3 p{
+    color: gray;
+    margin: 20px 0 60px;
+    
+}
+@media (max-width: 768px) {
+  h1 {
+    font-size: 24px;
+  }
+
+  input, button {
+    width: 100%;
+  }
+}
+
